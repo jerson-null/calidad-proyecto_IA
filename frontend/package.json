@@ -1,0 +1,18 @@
+{
+  "name": "space-invaders-frontend",
+  "version": "1.0.0",
+  "description": "Frontend para Space Invaders con Kaboom.js",
+  "type": "module",
+  "scripts": {
+    "start": "npx http-server -p 3000 -c-1"
+  },
+  "keywords": ["space-invaders", "game", "kaboom"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "kaboom": "3000.1.17"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

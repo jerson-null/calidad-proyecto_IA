@@ -1,0 +1,27 @@
+{
+  "name": "space-invaders-backend",
+  "version": "1.0.0",
+  "description": "Backend para Space Invaders",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "db:init": "node src/config/initDB.js"
+  },
+  "keywords": ["space-invaders", "game", "api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "4.19.2",
+    "cors": "2.8.5",
+    "mysql2": "3.11.4",
+    "dotenv": "16.4.5"
+  },
+  "devDependencies": {
+    "jest": "29.7.0",
+    "supertest": "6.3.4",
+    "eslint": "9.5.0"
+  }
+}
